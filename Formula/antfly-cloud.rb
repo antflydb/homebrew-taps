@@ -5,12 +5,12 @@
 class AntflyCloud < Formula
   desc "Command-line tools for Antfly Cloud"
   homepage "https://docs.antfly.io"
-  version "0.1.0"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://releases.antfly.io/antfly-cloud/v0.1.0/antfly-cloud_0.1.0_Darwin_x86_64.tar.gz"
-      sha256 "ecd86c57844873c251b583b87823e7c9f6d4757c66b7c298c9ea2b890a793365"
+      url "https://releases.antfly.io/antfly-cloud/v0.1.2/antfly-cloud_0.1.2_Darwin_x86_64.tar.gz"
+      sha256 "29fa745a70beba81983f9a1ee8d362536b01207858084ac79d2ddee1de0aa9bd"
 
       define_method(:install) do
         bin.install "antfly-cloud"
@@ -22,8 +22,8 @@ class AntflyCloud < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://releases.antfly.io/antfly-cloud/v0.1.0/antfly-cloud_0.1.0_Darwin_arm64.tar.gz"
-      sha256 "2aad0c3ca55fa9d0c569621cfd46d9887e72a1ae0f260dad5eb6417abb8ffdcb"
+      url "https://releases.antfly.io/antfly-cloud/v0.1.2/antfly-cloud_0.1.2_Darwin_arm64.tar.gz"
+      sha256 "04a308cf0a4486abb8d6358cc36732bb9cbb2f8963f89776d1b40ade91a5813b"
 
       define_method(:install) do
         bin.install "antfly-cloud"
@@ -38,8 +38,8 @@ class AntflyCloud < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://releases.antfly.io/antfly-cloud/v0.1.0/antfly-cloud_0.1.0_Linux_x86_64.tar.gz"
-      sha256 "c6356886edc45fb2c184a6ccdc0737545a7891f846d5ed4f2d6f113cf435ed07"
+      url "https://releases.antfly.io/antfly-cloud/v0.1.2/antfly-cloud_0.1.2_Linux_x86_64.tar.gz"
+      sha256 "e034a6a7ad9c4593b2bd25a1a9a1bdc463d4263edc52b731d57f8134920da2d3"
       define_method(:install) do
         bin.install "antfly-cloud"
         doc.install "README.md"
@@ -50,8 +50,8 @@ class AntflyCloud < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://releases.antfly.io/antfly-cloud/v0.1.0/antfly-cloud_0.1.0_Linux_arm64.tar.gz"
-      sha256 "cb4866772e5d0389dba88f8cb60ff1fc94f637d2289293e1206a3211c5d84ceb"
+      url "https://releases.antfly.io/antfly-cloud/v0.1.2/antfly-cloud_0.1.2_Linux_arm64.tar.gz"
+      sha256 "5dfdc1685e9b1733f45e44aca150b9d3ddb8abe19c33694c13e2ea17311048d4"
       define_method(:install) do
         bin.install "antfly-cloud"
         doc.install "README.md"
